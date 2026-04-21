@@ -1,0 +1,209 @@
+/* BASE ORIGINAL */
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg, #dbeeff, #f0f8ff);
+    margin: 40px;
+}
+
+/* HEADER */
+header{
+    margin-bottom: 40px;
+}
+
+/* LOGO (NO TOCO POSICION) */
+.logo{
+    width: 80px;
+    position: absolute;
+    left: 40px;
+}
+
+/* TITULO */
+h1{
+    margin-left: 120px;
+    font-size: 40px;
+    color: #1e3c72;
+}
+
+/* NAV */
+nav{
+    margin-left: 120px;
+    margin-top: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #1e3c72;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* HOVER */
+nav a:hover{
+    color: #ff4d4d;
+}
+
+/* CONTENEDOR */
+.cont{
+    display: flex;
+    margin-top: 40px;
+}
+
+/* IMAGENES */
+.imagen{
+    width: 240px;
+    margin-right: 60px;
+    border-radius: 10px;
+}
+
+.imagen1{
+    width: 370px;
+    margin-right: 60px;
+    border-radius: 10px;
+}
+
+.imagen2{
+    width: 350px;
+    margin-right: 60px;
+    border-radius: 10px;
+}
+
+/* TEXTO */
+.texto{
+    max-width: 600px;
+}
+
+/* TITULOS */
+h2,h3{
+    margin-top: 0;
+    color: #1e3c72;
+}
+
+/* BARRA SUPERIOR */
+.ue{
+    border: solid 1px;
+    text-align: center;
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+}
+
+/* IMAGEN GRANDE */
+.img{
+    width: 1300px;
+    height: 650px;
+    border-radius: 10px;
+}
+
+/* TEXTO BLANCO */
+.xt{
+    color: white;
+}
+
+/* TITULO PRINCIPAL */
+.cla{
+    position: absolute;
+    color: #00aaff;
+    margin-left: 450px;
+}
+
+/* LOGO GRANDE */
+.logo{
+    position: absolute;
+    width: 200px;
+    margin-left:1100px;
+    margin-top: 30px;
+}
+
+/* GAME INFO */
+.game_info{
+    margin-left: 300px;
+}
+
+.inf{
+    margin-left: 150px;
+    color: #1e3c72;
+}
+
+.inf1{
+    margin-left: 150px;
+    text-decoration: underline;
+}
+
+/* ===== TABLA MEJORADA ===== */
+.th1 {
+    letter-spacing: 0.5px;
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.th1 th {
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 12px;
+}
+
+.th1 td {
+    padding: 10px;
+    text-align: center;
+    background-color: #f2f8ff;
+}
+
+.th1 tr:nth-child(even) td {
+    background-color: #e6f0ff;
+}
+
+.th1 tr:hover td {
+    background-color: #cce4ff;
+    transition: 0.2s;
+}
+
+/* RULES */
+.rules{ 
+    text-align: center;
+}
+
+.ihf{
+    font-size: 20px;
+    margin-bottom: 100px;
+    color: #555;
+}
+
+.rul1{
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.rul11{
+    font-size: 20px;
+}
+
+/* NAV CENTRADO */
+.navv{
+    margin-left: 450px;
+}
+
+.nv1{
+    margin-left: 10px;
+}
+
+/* TITULOS RULES */
+.n1{
+    margin-top: 50px;
+    color: #1e3c72;
+}
+
+/* LISTAS */
+.lista{
+    padding-left: 20px;
+}
+
+.lista li{
+    margin-bottom: 8px;
+    transition: 0.2s;
+}
+
+.lista li:hover{
+    color: #00aaff;
+}
